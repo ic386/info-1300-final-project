@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/site.css">
+    <title>Recipes</title>
+</head>
+
+<body>
+    <header>
+        <!-- Source: Created by Ivy Chen in Adobe Photoshop and Illustrator.
+         Original Images:
+         - Pan: https://stock.adobe.com/search?k=food+toss
+         - Grapefruit: https://stock.adobe.com/images/ripe-slice-of-pink-grapefruit-citrus-fruit-isolated-on-white-background-with-clipping-path/204483136 -->
+
+        <picture>
+            <img src="images/logo.svg" alt="logo">
+        </picture>
+
+        <div>
+            <h1> Citrus Fusion Recipes </h1>
+
+            <button id="burger" aria-label="show navigation menu">
+                <picture>
+                    <img src="images/hamborg.png" alt="hamburger menu">
+                </picture>
+            </button>
+
+            <nav id="menu" class="accessible-hidden">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="title">Recipes</h2>
+
+        <section>
+            <div>
+                <h2><a href="boil.html">Cajun Seafood Boil</a></h2>
+
+                <picture>
+                    <img class="hearts" src="images/fivehearts.png" alt="five hearts out of five">
+                </picture>
+
+                <div class="ingredients">
+                    <p>Meats & Proteins</p>
+                    <p>Vegetables</p>
+                    <p>Fruits</p>
+                </div>
+
+                <!-- Source: https://www.butterbeready.com/seafood-boil-with-garlic-butter-sauce/ -->
+
+                <p>This is the BEST Seafood Boil recipe you can whip up right at home, y'all. It's loaded with jumbo shrimp, crab, andouille sausage, potatoes, eggs, and corn on the cob that's simmered in a flavor-filled broth of Cajun spices and aromatics. All that hearty goodness gets drowned and smothered in an epic garlic butter sauce. This finger-licking-good seafood boil recipe is an easy meal that serves a crowd!</p>
+            </div>
+
+            <div>
+                <!-- Source: https://takestwoeggs.com/vietnamese-cajun-seafood-boil/ -->
+                <picture>
+                    <source srcset="images/seafoodboilhorizontal2.jpg" media="(min-width:650px)">
+                    <img src="images/seafoodboilhorizontal.jpg" alt="takes two eggs seafood boil">
+                </picture>
+                Source: <cite><a href="https://takestwoeggs.com/vietnamese-cajun-seafood-boil/">TakesTwoEgg's Seafood Boil</a></cite>
+            </div>
+        </section>
+
+        <section>
+            <div>
+                <h2><a href="kulfi.html">Kulfi Tres Leches Cupcakes</a></h2>
+
+                <picture>
+                    <img class="hearts" src="images/fourhearts.png" alt="four hearts out of five">
+                </picture>
+
+                <div class="ingredients">
+                    <p>Meats & Proteins</p>
+                    <p>Dairy</p>
+                    <p>Grains</p>
+                </div>
+
+                <!-- Source: https://thetableofspice.com/recipes/kulfi-tres-leches-cupcakes/ -->
+
+                <p>Alright, dessert enthusiasts, gather 'round! Have you ever thought about what might happen if an Indian Kulfi and a Mexican Tres Leches had a baby? No? Just me? Well, hold onto your spoons, because I'm about to introduce you to the love child of these two delicacies: Kulfi Tres Leches Cupcakes. I swear, these cupcakes will make your taste buds do the cha-cha!</p>
+            </div>
+
+            <div>
+                <!-- Source: https://thetableofspice.com/recipes/kulfi-tres-leches-cupcakes/ -->
+                <picture>
+                    <source srcset="images/kulfihorizontal.jpg" media="(min-width:650px)">
+                    <img src="images/kulfisquare.jpg" alt="the table of spice kulfi tres leches cupcakes">
+                </picture>
+                Source: <cite><a href="https://thetableofspice.com/recipes/kulfi-tres-leches-cupcakes/">The Table of Spice's Kulfi Tres Leches Cupcakes</a></cite>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> © 2026 Citrus Fusion Company</p>
+
+        <div>
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/?hl=en">
+                        <!-- Source: https://www.meta.com/brand/resources/instagram/instagram-brand/?srsltid=AfmBOopYXHjJ7GSbOjVxGXCoZi-PbxBYDKOmV0fns4BUydQ8DsI4sz1G -->
+                        <picture>
+                            <img src="images/insta.png" alt="instalogo">
+                        </picture>
+                    </a>
+
+                <li>
+                    <a href="https://x.com/">
+                        <!-- Source: https://about.x.com/en/who-we-are/brand-toolkit -->
+                        <picture>
+                            <img src="images/x.png" alt="xlogo">
+                        </picture>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.youtube.com/">
+                        <!--Source: https://brand.youtube/ -->
+                        <picture>
+                            <img src="images/youtube.png" alt="youtubelogo">
+                        </picture>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    <script src="scripts/jquery-3.7.1.js"></script>
+    <script src="scripts/hamburger.js"></script>
+</body>
+</html>
